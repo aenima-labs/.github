@@ -1,0 +1,32 @@
+name: Research
+description: A question to answer with a spike, experiment, benchmark or analysis
+type: Research
+projects: ["aenima-labs/1"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: One question, phrased so the answer can be yes, no, a number or a recommendation.
+    validations:
+      required: true
+  - type: textarea
+    id: feeds
+    attributes:
+      label: What it feeds
+      description: The decision, ticket or milestone that waits for the answer.
+  - type: textarea
+    id: approach
+    attributes:
+      label: Approach and budget
+      description: How you will find out, and the limit in time and API spend. Stop at the budget and report what you have.
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      value: |
+        - [ ] Findings posted as a comment (or a doc in the repo, linked)
+        - [ ] Follow-up tickets opened and linked
+        - [ ] Spike code left unmerged unless a Feature ticket asks for it

@@ -1,0 +1,40 @@
+name: Decision
+description: A choice for Anton, with options and a recommendation
+type: Decision
+labels: ["anton"]
+projects: ["aenima-labs/1"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Close this with a comment that starts with **Decision:**, then why, what changes and links to the follow-up tickets. If it changes the design, a PR updates the doc and links back here.
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: What prompted it, constraints, links.
+  - type: textarea
+    id: options
+    attributes:
+      label: Options
+      description: Each option with what it costs and what it gives.
+      value: |
+        1. 
+        2. 
+    validations:
+      required: true
+  - type: textarea
+    id: recommendation
+    attributes:
+      label: Recommendation
+  - type: input
+    id: needed_by
+    attributes:
+      label: Needed by
+      description: A date, or what waits for it.

@@ -1,0 +1,26 @@
+name: Feature
+description: A capability or change someone will notice
+type: Feature
+projects: ["aenima-labs/1"]
+body:
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Outcome
+      description: What changes, and for whom, in one or two sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      description: Checkable statements, including where it is verified (dev deploy, device, eval run).
+      value: |
+        - [ ] 
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context and links
+      description: Why now, related tickets, docs, traces, PRs. An approach, if there is one already.
